@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nullgrad"
+version = "0.1.0"
+description = "NullGrad: Experimental Anti-AI & Post-Quantum Key Encapsulation Mechanism over Noisy Tropical Matrix Algebra"
+readme = "../README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = [
+    "numpy>=1.26.0",
+]
+
+[project.urls]
+Repository = "https://github.com/motiram944/nullgrad-pqc"
+Issues = "https://github.com/motiram944/nullgrad-pqc/issues"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+redteam = [
+    "torch>=2.2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["nullgrad*", "redteam*", "bench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

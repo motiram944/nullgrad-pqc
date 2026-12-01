@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+dist/
+build/
+
+# Next.js / Node
+web/node_modules/
+web/.next/
+web/out/
+.DS_Store
